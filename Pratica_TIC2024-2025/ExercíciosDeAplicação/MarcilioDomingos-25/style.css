@@ -1,0 +1,138 @@
+@font-face {
+    font-family: 'Poppins';
+    src: url('fonts/Poppins-Regular.woff2') format('woff2'),
+         url('fonts/Poppins-Regular.woff') format('woff'),
+         url('fonts/Poppins-Regular.ttf') format('truetype');
+    font-weight: bolder;
+    font-style: normal;
+}
+
+*{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100%;
+    background: linear-gradient(315deg,#2f3293, #aa2370 );
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+section {
+    margin: auto;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    border-collapse: collapse;
+    border-radius: 10px;
+    box-shadow: 0px 5px 25px rgba(0, 0, 0, 0.3);
+}
+
+#welcomeMessage {
+    background: linear-gradient(315deg,#2f3293, #aa2370 );
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    padding: 50px;
+    color: antiquewhite;
+    border-radius: 10px 10px 0 0;
+    border-top: 0;
+    width: 100%;
+}
+
+#loginScreen{
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px 10px 0 0;
+}
+input {
+    padding: 14px 40px;
+    width: 60%;
+    border-radius: 20px;
+    border: none;
+    background-color: #aa23706a;
+    margin-bottom: 5px;
+}
+input#username:enabled {
+    outline: none;
+    color: #ffffff;
+}
+input#password:enabled {
+    outline: none;
+    color: #ffffff;
+}
+
+#loginInput {
+    padding: 14px 30px;
+    margin-bottom: 5px;
+    width: 30%;
+    border: 2px solid #2f3293;
+    background-color: white;
+    color: #aa2370;
+    border-radius: 20px;
+    transition: all 0.4s ease-in-out;
+}
+input#loginInput:hover {
+    background-image: linear-gradient(315deg,#2f3293, #aa2370 );
+    color: white;
+    border: 2px solid white;
+}
+input::placeholder {
+    color: #ffffff;
+}
+
+#welcomeMessage p {
+    max-width: 300px; 
+    text-align: center; 
+    margin: auto; 
+    font-size: 12px;
+}
+#loginScreen p {
+    max-width: 350px;
+    margin: auto;
+    text-align: center;
+    font-size: 12px;
+}
+
+ section #welcomeMessage h1 {
+    font-size: 2em;
+    text-align: center;
+ }
+ section #loginScreen h1 {
+    color:#aa2370;
+    margin-top: 20px;
+    margin-bottom: -8px;
+ }
+ a {
+    text-decoration: none;
+    color: #aa2370;
+ }
+ #poweredBy {
+    text-align: center;
+    color: white;
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#poweredBy a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#poweredBy a:hover {
+    text-decoration: underline;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+ 

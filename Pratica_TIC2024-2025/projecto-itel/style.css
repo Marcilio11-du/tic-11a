@@ -1,0 +1,33 @@
+p {
+    text-align: justify;
+    color: #8a2be2;
+    background-color: rgba(255, 228, 196, 0.523);
+}
+h1 {
+    text-align: center;
+    color:antiquewhite;
+    background-color: brown;
+}
+#lastP {
+    color: aqua;
+    background-color: brown;
+    text-align: center;
+}
+#secondP {
+    color: rgb(23, 212, 212);
+    background-color: rgb(138, 74, 74);
+    text-align: right;
+}
+
+.legenda {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+    color: rgb(6, 223, 150);
+}
+
+#img1 {
+    text-align: center;
+}
+#img2 {
+    text-align: right;
+}

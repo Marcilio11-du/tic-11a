@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Imposto sobre o Rendimento</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .form-container {
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            background-color: #f9f9f9;
+        }
+        .form-container h2 {
+            text-align: center;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .form-group button {
+            width: 100%;
+            padding: 10px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .form-group button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Formulário de Declaração de Imposto sobre o Rendimento</h2>
+    <form action="#" method="post">
+
+        <!-- Dados Pessoais -->
+        <div class="form-group">
+            <label for="nome">Nome Completo</label>
+            <input type="text" id="nome" name="nome" required>
+        </div>
+
+        <div class="form-group">
+            <label for="nif">Número de Identificação Fiscal (NIF)</label>
+            <input type="text" id="nif" name="nif" required>
+        </div>
+
+        <div class="form-group">
+            <label for="endereco">Endereço</label>
+            <input type="text" id="endereco" name="endereco" required>
+        </div>
+
+        <!-- Rendimentos -->
+        <div class="form-group">
+            <label for="rendimentos">Total de Rendimentos (em Kz)</label>
+            <input type="number" id="rendimentos" name="rendimentos" step="0.01" required>
+        </div>
+
+        <!-- Deduções -->
+        <div class="form-group">
+            <label for="deducoes">Total de Deduções Permitidas (em Kz)</label>
+            <input type="number" id="deducoes" name="deducoes" step="0.01">
+        </div>
+
+        <!-- Cálculo Final -->
+        <div class="form-group">
+            <label for="imposto">Cálculo do Imposto (em Kz)</label>
+            <textarea id="imposto" name="imposto" rows="2" readonly></textarea>
+        </div>
+
+        <div class="form-group">
+            <button type="submit">Submeter Declaração</button>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>

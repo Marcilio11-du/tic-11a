@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio</title>
+</head>
+<body>
+    <h1>Lâmpada interactiva</h1>
+        <img src="img/IMG-20250506-WA0008.jpg" alt="Lâmpada apagada" id="img" width="300px">
+        <button onclick="turnOn()">Ligar</button>
+        <button onclick="turnOff()">Apagar</button>
+        <button onclick="breakLamp()">Partir</button>
+    <script>
+        let img = document.getElementById('img');
+    
+        function turnOn() {
+            img.src = "img/IMG-20250506-WA0009.jpg";
+            //img.setAttribute("src", "img/IMG-20250506-WA0009.jpg");
+            //img.setAttribute("alt", "Lâmpada ligada");
+        }
+        function turnOff() {
+            img.src = "img/IMG-20250506-WA0008.jpg";
+            //img.setAttribute("src", "img/IMG-20250506-WA0008.jpg");
+            //img.setAttribute("alt", "Lâmpada apagada");
+        }
+        function breakLamp() {
+            img.src = "img/IMG-20250506-WA0010.jpg";
+            //img.setAttribute("src", "img/IMG-20250506-WA0010.jpg");
+            //img.setAttribute("alt", "Lâmpada Quebrada");
+        }
+    </script>
+</body>
+</html>

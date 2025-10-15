@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de cálculo de epecificidade</title>
+    <style>
+        h1 { color: blue; } /* Especificidade: (0,0,0,1) → 1
+ponto */
+
+        .titulo { color: red; } /* Especificidade: (0,0,1,0) → 10
+        pontos */
+        #principal { color: green; } /* Especificidade: (0,1,0,0) →
+100 pontos */
+
+        p { color: blue !important; }
+        #meu-paragrafo { color: red; } /* Mesmo com maior especificidade,
+não será aplicado */
+
+        div:not(.especial) { color: blue; } /* Especificidade: (0,0,1,1) →
+11 pontos */
+
+    </style>
+</head>
+<body>
+    <div class="especial">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Perferendis molestiae mollitia facere. Alias incidunt animi autem sit assumenda mollitia ipsam impedit quae eum sed repellendus temporibus reprehenderit dolorem, numquam eligendi?
+    </div>
+    <h1 id="principal" class="titulo">Texto de Exemplo</h1>
+    <p id="meu-paragrafo">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aliquam sed aliquid nam vitae voluptas enim animi odit numquam, ullam ex molestias reiciendis amet quis ea dolorum sint rerum vel tempora?</p>
+</body>
+</html>

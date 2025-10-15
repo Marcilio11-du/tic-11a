@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 3</title>
+    <style>
+        #text {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="text">Texto Original</h1>
+    <button onclick="changeText()">Mudar Texto</button>
+    <button onclick="increaseFont()">Aumentar Fonte</button>
+    <button onclick="hideText()">Esconder</button>
+    <button onclick="showText()">Mostrar</button>
+    <script>
+        let text = document.getElementById('text');
+
+        function changeText(){
+            text.innerText = "Olá grande Chefe ND";
+        }
+        function increaseFont() {
+            text.style.fontSize = "50px";
+        }
+        function hideText() {
+            text.style.display = "none";
+        }
+        function showText() {
+            text.style.display = "block";
+        }
+    </script>
+</body>
+</html>
